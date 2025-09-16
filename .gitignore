@@ -1,0 +1,15 @@
+#Credentials
+credentials.json
+
+# Excel files (input/output)
+flood-demo 08 Aug-2025-CHPH.xlsm
+
+# Bat run files
+run.bat
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# System files
+Thumbs.db  # Windows

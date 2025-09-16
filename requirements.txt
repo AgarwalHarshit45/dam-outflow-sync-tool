@@ -1,0 +1,8 @@
+pandas
+gspread
+oauth2client
+win32
+datetime
+os
+openpyxl
+pathlib
